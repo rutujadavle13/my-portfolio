@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Rutuja Davle BCA student and full stack web developer - HTML, CSS, JS, React"
+    />
+    <title>Rutuja Davle | Full Stack Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- header / navbar section -->
+    <header class="header">
+      <a href="#" class="logo">Rutuja</a>
+
+      <nav class="navbar">
+        <button id="menu-close-button">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <a href="#home" style="--i: 1" class="active">Home</a>
+        <a href="#about" style="--i: 2">About Me</a>
+        <a href="#skills" style="--i: 3">Skills</a>
+        <a href="#projects" style="--i: 4">Projects</a>
+        <a href="#contact" style="--i: 5">Contact</a>
+      </nav>
+      <button id="menu-open-button"><i class="fa-solid fa-bars"></i></button>
+    </header>
+
+    <!-- home section  -->
+    <section class="home" id="home">
+      <div class="home-content">
+        <h3>Hello, It's Me</h3>
+        <h1>Rutuja Davle</h1>
+        <h3>And I'm a <span class="text"></span></h3>
+        <p>
+          Hello! I am Rutuja, a BCA student and Full stack Web Developer<br />passionate
+          about creating clean and functional websites.
+        </p>
+        <div class="social-link-list">
+          <a href="https://www.linkedin.com/in/rutuja-davle-9233743a2"
+            ><i class="bx bxl-linkedin"></i
+          ></a>
+          <a href="#"><i class="bx bxl-instagram"></i></a>
+          <a href="#"><i class="bx bxl-whatsapp"></i></a>
+          <a href="#"><i class="bx bxl-facebook"></i></a>
+        </div>
+        <a href="#about" class="btn-box">More About Me</a>
+      </div>
+      <div class="home-image-wrapper">
+        <img
+          src="My_Profile.png"
+          alt="Portrait photo of Rutuja Davle"
+          class="home-image"
+          loading="lazy"
+        />
+      </div>
+    </section>
+
+    <!--about section  -->
+    <section class="about" id="about">
+      <div class="home-image-wrapper about-img">
+        <img
+          src="My_Profile.png"
+          alt="Portrait photo of Rutuja Davle"
+          class="home-image"
+          loading="lazy"
+        />
+      </div>
+      <div class="about-content">
+        <h2>About <span>Me</span></h2>
+        <h4>Full Stack Developer</h4>
+        <p>
+          Hi, I'm Rutuja Davle, a passionate BCA student and aspiring full-stack
+          web developer. I love turning ideas into reality through clean and
+          responsive web designs. I'm currently learning HTML, CSS, JavaScript,
+          React, Node.js, and MongoDB to build powerful web applications.
+          Curious and creative by nature, I enjoy solving problems and exploring
+          new technologies. I'm also working on real-world projects to improve
+          my coding skills and portfolio. Apart from coding, I enjoy designing
+          and always strive for user-friendly interfaces. I believe in
+          continuous learning and staying updated with the latest tech trends.
+          My goal is to contribute to impactful tech solutions and grow as a
+          professional developer.
+        </p>
+      </div>
+    </section>
+    <!-- skills section -->
+    <section class="skills" id="skills">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div class="skill-column">
+          <h3>Frontend</h3>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Bootstrap</li>
+            <li>jQuery</li>
+            <li>React.js</li>
+          </ul>
+        </div>
+        <div class="skill-column">
+          <h3>Backend</h3>
+          <ul>
+            <li>Node.js</li>
+            <li>Express.js</li>
+            <li>PHP</li>
+            <li>MySQL</li>
+          </ul>
+        </div>
+        <div class="skill-column">
+          <h3>Tools</h3>
+          <ul>
+            <li>Git & Github</li>
+            <li>VS Code</li>
+            <li>Postman</li>
+          </ul>
+        </div>
+        <div class="skill-column">
+          <h3>Others Skills</h3>
+          <ul>
+            <li>C / C++</li>
+            <li>Python</li>
+            <li>MongoDB</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- projects section -->
+    <!-- <section class="projects" id="projects"></section> -->
+    <!-- contact section -->
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+      <h2 class="section-title">My <span>Projects</span></h2>
+
+      <div class="project-container">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <h3>Personal Portfolio Website</h3>
+          <p>
+            A beginner-friendly personal portfolio website to showcase my
+            skills, projects, and contact details.
+          </p>
+
+          <div class="project-tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="project-links">
+            <a href="YOUR_GITHUB_LINK" target="_blank">GitHub</a>
+            <a href="YOUR_LIVE_LINK" target="_blank">Live Demo</a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+          <h3>Student Task Manager</h3>
+          <p>
+            A task management application that allows students to add, update,
+            delete, and manage their tasks.
+          </p>
+
+          <div class="project-tech">
+            <span>React</span>
+            <span>Tailwind CSS</span>
+            <span>Node.js</span>
+            <span>MongoDB</span>
+          </div>
+
+          <div class="project-links">
+            <a
+              href="https://github.com/rutujadavle13/student-task-manager"
+              target="_blank"
+              >GitHub</a
+            >
+            <a
+              href="https://student-task-manager-seven-tau.vercel.app"
+              target="_blank"
+              >Live Demo</a
+            >
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+          <h3>Hot Chat Cafe</h3>
+          <p>
+            A cafe website where users can explore the cafe, view its menu, and
+            learn more about its services.
+          </p>
+
+          <div class="project-tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="project-links">
+            <a
+              href="https://github.com/rutujadavle13/Hot-chats-cafe-website"
+              target="_blank"
+              >GitHub</a
+            >
+            <a
+              href="https://rutujadavle13.github.io/Hot-chats-cafe-website/"
+              target="_blank"
+              >Live Demo</a
+            >
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card">
+          <h3>Snake Game</h3>
+          <p>
+            A classic snake game where players control a snake, collect food,
+            and try to achieve a high score.
+          </p>
+
+          <div class="project-tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="project-links">
+            <a
+              href="https://github.com/rutujadavle13/Snake-Game"
+              target="_blank"
+              >GitHub</a
+            >
+            <a
+              href="https://rutujadavle13.github.io/Snake-Game/"
+              target="_blank"
+              >Live Demo</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="section-title">Contact <span>Me</span></h2>
+      <form
+        class="contact-form"
+        action="https://formspree.io/f/YOUR_FORM_ID"
+        method="POST"
+      >
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea
+          name="message"
+          rows="6"
+          placeholder="Your Message"
+          required
+        ></textarea>
+        <button type="submit" class="btn-box">Send Message</button>
+      </form>
+    </section>
+
+    <!-- footer section -->
+    <footer>
+      <p>
+        <i class="fa-regular fa-copyright"></i> 2026 Rutuja Davle | Portfolio
+        build with ❤️ using HTML, CSS & JS
+      </p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
